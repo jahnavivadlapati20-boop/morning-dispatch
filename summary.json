@@ -1,0 +1,339 @@
+{
+  "dataset": "NYC TLC Yellow Taxi Trip Records January 2024",
+  "period": "2024-01-01 to 2024-01-31",
+  "timezone": "America/New_York",
+  "shift": "07:00-11:00 local (07,08,09,10 hours)",
+  "source_url": "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page",
+  "archive_weather_url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.75&longitude=-73.98&start_date=2024-01-01&end_date=2024-01-31&hourly=precipitation&timezone=America%2FNew_York",
+  "weather_cutoff_mm": 1,
+  "weather_point": [
+    40.75,
+    -73.98
+  ],
+  "raw_rows": 2964624,
+  "raw_columns": 19,
+  "out_of_month_or_missing": 18,
+  "valid_jan": 2964606,
+  "invalid_city_after_jan": 12313,
+  "valid_city": 2952293,
+  "city_morning": 466647,
+  "manhattan_morning": 419481,
+  "selected_morning": 126202,
+  "selected_all_day": 643118,
+  "zones": [
+    {
+      "zone_id": 236,
+      "zone": "Upper East Side North",
+      "borough": "Manhattan",
+      "morning_pickups": 30698,
+      "all_day_pickups": 136464,
+      "morning_share_pct": 22.5,
+      "groups": {
+        "weekday": {
+          "days": 23,
+          "mean": 1162.39,
+          "median": 1241.0,
+          "p75": 1378.0,
+          "wet_days": 3,
+          "dry_days": 20,
+          "wet_mean": 1341.33,
+          "dry_mean": 1135.55,
+          "weather_enabled": true,
+          "wet_dry_pct": 18.12
+        },
+        "weekend": {
+          "days": 8,
+          "mean": 495.38,
+          "median": 486.5,
+          "p75": 554.0,
+          "wet_days": 2,
+          "dry_days": 6,
+          "wet_mean": 451.5,
+          "dry_mean": 510.0,
+          "weather_enabled": false,
+          "wet_dry_pct": -11.47
+        }
+      }
+    },
+    {
+      "zone_id": 237,
+      "zone": "Upper East Side South",
+      "borough": "Manhattan",
+      "morning_pickups": 24192,
+      "all_day_pickups": 142707,
+      "morning_share_pct": 16.95,
+      "groups": {
+        "weekday": {
+          "days": 23,
+          "mean": 916.96,
+          "median": 994.0,
+          "p75": 1054.5,
+          "wet_days": 3,
+          "dry_days": 20,
+          "wet_mean": 1054.67,
+          "dry_mean": 896.3,
+          "weather_enabled": true,
+          "wet_dry_pct": 17.67
+        },
+        "weekend": {
+          "days": 8,
+          "mean": 387.75,
+          "median": 371.5,
+          "p75": 408.5,
+          "wet_days": 2,
+          "dry_days": 6,
+          "wet_mean": 338.5,
+          "dry_mean": 404.17,
+          "weather_enabled": false,
+          "wet_dry_pct": -16.25
+        }
+      }
+    },
+    {
+      "zone_id": 186,
+      "zone": "Penn Station/Madison Sq West",
+      "borough": "Manhattan",
+      "morning_pickups": 20242,
+      "all_day_pickups": 104522,
+      "morning_share_pct": 19.37,
+      "groups": {
+        "weekday": {
+          "days": 23,
+          "mean": 773.96,
+          "median": 772.0,
+          "p75": 963.5,
+          "wet_days": 3,
+          "dry_days": 20,
+          "wet_mean": 799.67,
+          "dry_mean": 770.1,
+          "weather_enabled": true,
+          "wet_dry_pct": 3.84
+        },
+        "weekend": {
+          "days": 8,
+          "mean": 305.12,
+          "median": 290.0,
+          "p75": 345.75,
+          "wet_days": 2,
+          "dry_days": 6,
+          "wet_mean": 256.5,
+          "dry_mean": 321.33,
+          "weather_enabled": false,
+          "wet_dry_pct": -20.18
+        }
+      }
+    },
+    {
+      "zone_id": 162,
+      "zone": "Midtown East",
+      "borough": "Manhattan",
+      "morning_pickups": 17896,
+      "all_day_pickups": 106717,
+      "morning_share_pct": 16.77,
+      "groups": {
+        "weekday": {
+          "days": 23,
+          "mean": 670.13,
+          "median": 653.0,
+          "p75": 801.5,
+          "wet_days": 3,
+          "dry_days": 20,
+          "wet_mean": 761.33,
+          "dry_mean": 656.45,
+          "weather_enabled": true,
+          "wet_dry_pct": 15.98
+        },
+        "weekend": {
+          "days": 8,
+          "mean": 310.38,
+          "median": 315.0,
+          "p75": 334.5,
+          "wet_days": 2,
+          "dry_days": 6,
+          "wet_mean": 284.0,
+          "dry_mean": 319.17,
+          "weather_enabled": false,
+          "wet_dry_pct": -11.02
+        }
+      }
+    },
+    {
+      "zone_id": 239,
+      "zone": "Upper West Side South",
+      "borough": "Manhattan",
+      "morning_pickups": 17396,
+      "all_day_pickups": 88474,
+      "morning_share_pct": 19.66,
+      "groups": {
+        "weekday": {
+          "days": 23,
+          "mean": 609.83,
+          "median": 680.0,
+          "p75": 701.5,
+          "wet_days": 3,
+          "dry_days": 20,
+          "wet_mean": 640.33,
+          "dry_mean": 605.25,
+          "weather_enabled": true,
+          "wet_dry_pct": 5.8
+        },
+        "weekend": {
+          "days": 8,
+          "mean": 421.25,
+          "median": 420.0,
+          "p75": 443.0,
+          "wet_days": 2,
+          "dry_days": 6,
+          "wet_mean": 354.0,
+          "dry_mean": 443.67,
+          "weather_enabled": false,
+          "wet_dry_pct": -20.21
+        }
+      }
+    },
+    {
+      "zone_id": 238,
+      "zone": "Upper West Side North",
+      "borough": "Manhattan",
+      "morning_pickups": 15778,
+      "all_day_pickups": 64234,
+      "morning_share_pct": 24.56,
+      "groups": {
+        "weekday": {
+          "days": 23,
+          "mean": 557.61,
+          "median": 573.0,
+          "p75": 618.0,
+          "wet_days": 3,
+          "dry_days": 20,
+          "wet_mean": 575.0,
+          "dry_mean": 555.0,
+          "weather_enabled": true,
+          "wet_dry_pct": 3.6
+        },
+        "weekend": {
+          "days": 8,
+          "mean": 369.12,
+          "median": 363.0,
+          "p75": 393.25,
+          "wet_days": 2,
+          "dry_days": 6,
+          "wet_mean": 315.5,
+          "dry_mean": 387.0,
+          "weather_enabled": false,
+          "wet_dry_pct": -18.48
+        }
+      }
+    }
+  ],
+  "daily_rows": 186,
+  "weekday_weekend": {
+    "weekday": {
+      "sum": 107890,
+      "mean": 4690.869565217391,
+      "count": 23
+    },
+    "weekend": {
+      "sum": 18312,
+      "mean": 2289.0,
+      "count": 8
+    }
+  },
+  "pooled_wet_mean": 3903.4,
+  "pooled_dry_mean": 4103.27,
+  "all_day_top6": [
+    {
+      "zone_id": 161,
+      "zone": "Midtown Center",
+      "pickups": 143469
+    },
+    {
+      "zone_id": 237,
+      "zone": "Upper East Side South",
+      "pickups": 142707
+    },
+    {
+      "zone_id": 236,
+      "zone": "Upper East Side North",
+      "pickups": 136464
+    },
+    {
+      "zone_id": 162,
+      "zone": "Midtown East",
+      "pickups": 106717
+    },
+    {
+      "zone_id": 230,
+      "zone": "Times Sq/Theatre District",
+      "pickups": 106324
+    },
+    {
+      "zone_id": 186,
+      "zone": "Penn Station/Madison Sq West",
+      "pickups": 104522
+    }
+  ],
+  "hours_city": {
+    "0": 78721,
+    "1": 53344,
+    "2": 37294,
+    "3": 24655,
+    "4": 16626,
+    "5": 18638,
+    "6": 41243,
+    "7": 83306,
+    "8": 116705,
+    "9": 128398,
+    "10": 138238,
+    "11": 149901,
+    "12": 163851,
+    "13": 169171,
+    "14": 182133,
+    "15": 188509,
+    "16": 189357,
+    "17": 205426,
+    "18": 212018,
+    "19": 183384,
+    "20": 159448,
+    "21": 160326,
+    "22": 142756,
+    "23": 108845
+  },
+  "sensitivity": {
+    "prediction": "08:00-12:00 will have more trips than 07:00-11:00 because 11:00 is likely busier than 07:00.",
+    "new_total": 143137,
+    "old_total": 126202,
+    "pct_change": 13.42,
+    "new_rank": [
+      236,
+      237,
+      186,
+      162,
+      239,
+      238
+    ]
+  },
+  "checks": {
+    "parquet_metadata": 2964624,
+    "duckdb_raw": 2964624,
+    "duckdb_valid": 2952293,
+    "duckdb_zone_counts": {
+      "162": 17896,
+      "186": 20242,
+      "236": 30698,
+      "237": 24192,
+      "238": 15778,
+      "239": 17396
+    },
+    "daily_sum": 126202,
+    "slice_date": "2024-01-10",
+    "slice_zone": 236,
+    "direct_mask_count": 1334,
+    "grouped_count": 1334
+  },
+  "sha256": {
+    "yellow_tripdata_2024-01.parquet": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+    "taxi_zone_lookup.csv": "1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed",
+    "january_weather.json": "e5f6c464a65fda42673da89a434e50e8a3654c2905a6957b4ee75346b1d9bc65"
+  }
+}

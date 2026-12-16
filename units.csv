@@ -1,0 +1,7 @@
+zone_id,zone,active_drivers,max_extra,market_share,trips_per_driver,reserve_pool,notes,rehearsal_precip_mm,rehearsal_drivers
+236,Upper East Side North,10,6,0.05,4,12,Normal operations,,
+237,Upper East Side South,9,6,0.05,4,12,Normal operations,,
+186,Penn Station/Madison Sq West,8,4,0.05,4,12,Station queue: maximum extra drivers applies,,
+162,Midtown East,6,5,0.05,4,12,Normal operations,,
+239,Upper West Side South,5,4,0.05,4,12,Normal operations,,
+238,Upper West Side North,5,3,0.05,4,12,Normal operations,,
